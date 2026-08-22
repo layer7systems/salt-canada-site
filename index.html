@@ -104,7 +104,7 @@
   .leaf:hover .leaf-tip{opacity:1;transform:none}
   @media(max-width:640px){.leaf-tip{display:none}.leaf svg{height:19px}}
   .burger{display:none;background:none;border:1px solid var(--line);border-radius:2px;color:var(--text);padding:8px 10px;cursor:pointer}
-  @media(max-width:1300px){
+  @media(max-width:1120px){
     .nav ul{display:none}
     .nav ul.open{
       display:flex;flex-direction:column;position:absolute;top:70px;left:0;right:0;
@@ -244,39 +244,6 @@
   }
   .ph-note b{color:var(--green);font-weight:500}
 
-  /* ---------- camille ---------- */
-  .mar-lead{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
-  @media(max-width:900px){.mar-lead{grid-template-columns:1fr}}
-  .mar-card{border:1px solid var(--line);background:var(--panel);padding:30px 28px}
-  .mar-card h3{font-family:var(--display);font-size:.82rem;letter-spacing:.24em;text-transform:uppercase;color:var(--green);font-weight:500}
-  .mar-card ul{margin:18px 0 0;padding:0;list-style:none}
-  .mar-card li{font-size:.9rem;color:var(--muted);padding:7px 0 7px 18px;position:relative;font-weight:300}
-  .mar-card li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:1px;background:var(--green)}
-  .sov-note{
-    border:1px solid var(--line-2);background:linear-gradient(90deg,rgba(124,194,66,.07),rgba(124,194,66,.01));
-    padding:26px 28px;margin-bottom:22px;display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap;
-  }
-  .sov-note .leafmark{flex:0 0 auto;height:34px}
-  .sov-note .leafmark svg{height:34px;width:auto}
-  .sov-note p{color:var(--text);font-weight:300;font-size:1rem;flex:1 1 320px}
-  .sov-note p b{color:var(--green);font-weight:500}
-  .tl.three{grid-template-columns:repeat(3,1fr)}
-  @media(max-width:760px){.tl.three{grid-template-columns:1fr}}
-  .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
-  @media(max-width:980px){.plans{grid-template-columns:1fr 1fr}}
-  @media(max-width:560px){.plans{grid-template-columns:1fr}}
-  .plan{background:var(--panel);padding:26px 22px 28px}
-  .plan .pn{font-family:var(--display);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
-  .plan .pp{font-family:var(--display);font-size:1.7rem;font-weight:300;color:var(--text);margin-top:12px}
-  .plan .pp span{font-size:.5em;color:var(--green);letter-spacing:.06em;margin-left:3px}
-  .plan .pd{font-size:.84rem;color:var(--muted);margin-top:8px;font-weight:300}
-  .pilot{
-    border:1px solid var(--line-2);background:rgba(124,194,66,.05);padding:24px 28px;margin-top:22px;
-    display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;
-  }
-  .pilot .pt{font-family:var(--display);font-size:1.15rem;font-weight:300}
-  .pilot .ps{font-size:.88rem;color:var(--muted);margin-top:6px;font-weight:300}
-  .terms{font-size:.8rem;color:var(--dim);margin-top:16px}
 
   /* ---------- timeline ---------- */
   .tl{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
@@ -399,7 +366,6 @@
       <ul id="navlinks">
         <li><a href="#stack" data-i18n="nav.stack">The Stack</a></li>
         <li><a href="#how" data-i18n="nav.how">How it works</a></li>
-        <li><a href="#camille" data-i18n="nav.camille">Camille</a></li>
         <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
         <li><a href="#trajectory" data-i18n="nav.trajectory">Trajectory</a></li>
         <li><a href="#company" data-i18n="nav.company">Company</a></li>
@@ -502,67 +468,9 @@
   </div>
 </section>
 
-<!-- ================= CAMILLE ================= -->
-<section class="sec alt" id="camille">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow" data-i18n="mar.eyebrow">Salt solutions · Available now</span>
-      <h2 data-i18n="mar.h2">Camille answers the phone in French and English. She never misses a call.</h2>
-      <p class="lede" data-i18n="mar.lede">A bilingual AI receptionist for Canadian trades, property managers and clinics. She picks up in whichever language the caller uses, triages the emergency, qualifies the job and books it straight into your calendar — nights, weekends and the third call while you are already on the roof.</p>
-    </div>
-
-    <div class="sov-note rv">
-      <span class="leafmark"><svg viewBox="-115 -94 222 234" width="222" height="234" aria-hidden="true"><use href="#maple"/></svg></span>
-      <p data-i18n="mar.sov"><b>She answers on a local Canadian number, in your own area code</b> — not a toll-free line that tells every caller they have reached a call centre somewhere else. Numbers available across the country, and she picks the language from the caller's first words and stays in it, so a French caller is never handed an English script.</p>
-    </div>
-
-    <div class="mar-lead rv">
-      <div class="mar-card">
-        <h3 data-i18n="mar.1t">Trades &amp; home services</h3>
-        <ul>
-          <li data-i18n="mar.1a">Tells a real emergency from a routine call, and reaches you immediately when it is one</li>
-          <li data-i18n="mar.1b">Confirms the full service address before anything is booked</li>
-          <li data-i18n="mar.1c">Quotes your call-out fee correctly, every time</li>
-          <li data-i18n="mar.1d">Covers evenings, weekends and the calls you are too busy to take</li>
-        </ul>
-      </div>
-      <div class="mar-card">
-        <h3 data-i18n="mar.2t">Property &amp; professional services</h3>
-        <ul>
-          <li data-i18n="mar.2a">Answers listing and tenant calls in seconds, in French or English</li>
-          <li data-i18n="mar.2b">Qualifies timeline, budget and financing before it reaches you</li>
-          <li data-i18n="mar.2c">Books showings and appointments directly into your calendar</li>
-          <li data-i18n="mar.2d">Serving your customers in French is not optional in Québec — she does it by default</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl three rv">
-      <div class="tl-item"><div class="when" data-i18n="mar.s1w">Step 01</div><div class="what" data-i18n="mar.s1t">Forward your line</div><div class="desc" data-i18n="mar.s1d">Keep your number. Point it at Camille for everything, or only after hours.</div><div class="rule"></div></div>
-      <div class="tl-item"><div class="when" data-i18n="mar.s2w">Step 02</div><div class="what" data-i18n="mar.s2t">Tell her the business</div><div class="desc" data-i18n="mar.s2d">Services, hours, service area, call-out fees, what counts as an emergency.</div><div class="rule"></div></div>
-      <div class="tl-item"><div class="when" data-i18n="mar.s3w">Step 03</div><div class="what" data-i18n="mar.s3t">She starts booking</div><div class="desc" data-i18n="mar.s3d">Live within 48 hours, booking into the calendar you already use.</div><div class="rule"></div></div>
-    </div>
-
-    <div class="plans rv">
-      <div class="plan"><div class="pn" data-i18n="mar.p1n">Starter</div><div class="pp">$797<span data-i18n="mar.mo">/mo</span></div><div class="pd" data-i18n="mar.p1d">Up to 500 calls a month</div></div>
-      <div class="plan"><div class="pn" data-i18n="mar.p2n">Growth</div><div class="pp">$1,297<span data-i18n="mar.mo">/mo</span></div><div class="pd" data-i18n="mar.p2d">Up to 1,200 calls a month</div></div>
-      <div class="plan"><div class="pn" data-i18n="mar.p3n">High volume</div><div class="pp">$2,397<span data-i18n="mar.mo">/mo</span></div><div class="pd" data-i18n="mar.p3d">Up to 2,500 calls a month</div></div>
-      <div class="plan"><div class="pn" data-i18n="mar.p4n">After-hours only</div><div class="pp">$397<span data-i18n="mar.mo">/mo</span></div><div class="pd" data-i18n="mar.p4d">Evenings, weekends and holidays</div></div>
-    </div>
-    <p class="terms" data-i18n="mar.terms">All prices in Canadian dollars, month to month, no contract. Overage billed at $0.60 per minute.</p>
-
-    <div class="pilot rv">
-      <div>
-        <div class="pt" data-i18n="mar.pilott">Try her for 14 days — $269</div>
-        <div class="ps" data-i18n="mar.pilots">A paid pilot on your own line, configured for your business. Keep going or walk away.</div>
-      </div>
-      <a class="btn" href="#contact" data-i18n="mar.pilotc">Book a pilot</a>
-    </div>
-  </div>
-</section>
 
 <!-- ================= HOW IT WORKS ================= -->
-<section class="sec" id="how">
+<section class="sec alt" id="how">
   <div class="wrap stack-wrap">
     <div class="stack-copy rv">
       <span class="eyebrow" data-i18n="how.eyebrow">The vertical stack</span>
@@ -792,7 +700,6 @@
         <div><label for="fi" data-i18n="ct.f.interest">Interest</label>
           <select id="fi" name="interest">
             <option data-i18n="ct.f.o1">AI cloud capacity</option>
-            <option data-i18n="ct.f.o6">Camille — AI receptionist</option>
             <option data-i18n="ct.f.o2">Hosting a site</option>
             <option data-i18n="ct.f.o3">Produce offtake</option>
             <option data-i18n="ct.f.o4">Investment</option>
@@ -833,34 +740,6 @@ const I18N = {
   fr: {
     "nav.stack":"La pile","nav.how":"Fonctionnement","nav.projects":"Projets","nav.trajectory":"Trajectoire",
     "nav.company":"Entreprise","nav.contact":"Contact","nav.cta":"Devenir partenaire","nav.leaf":"Infrastructure canadienne, juridiction canadienne","proj.1.name":"Site 01","proj.2.name":"Site 02",
-
-    "nav.camille":"Camille",
-
-    "mar.eyebrow":"Solutions Salt · Offert maintenant",
-    "mar.h2":"Camille répond au téléphone en français et en anglais. Elle ne manque aucun appel.",
-    "mar.lede":"Une réceptionniste IA bilingue pour les entrepreneurs, gestionnaires immobiliers et cliniques du Canada. Elle répond dans la langue de l'appelant, trie l'urgence, qualifie le travail et l'inscrit directement à votre agenda — le soir, la fin de semaine et pendant le troisième appel alors que vous êtes déjà sur le toit.",
-    "mar.sov":"Elle répond sur un numéro canadien local, dans votre propre indicatif régional — pas une ligne sans frais qui annonce à chaque appelant qu'il a joint un centre d'appels ailleurs. Des numéros offerts partout au pays, et elle choisit la langue dès les premiers mots de l'appelant et s'y tient : un client francophone ne se fait jamais servir un script anglais.",
-    "mar.1t":"Métiers et services résidentiels",
-    "mar.1a":"Distingue une véritable urgence d'un appel de routine, et vous joint immédiatement le cas échéant",
-    "mar.1b":"Confirme l'adresse complète du service avant toute réservation",
-    "mar.1c":"Cite correctement vos frais de déplacement, chaque fois",
-    "mar.1d":"Couvre les soirs, les fins de semaine et les appels que vous n'avez pas le temps de prendre",
-    "mar.2t":"Immobilier et services professionnels",
-    "mar.2a":"Répond aux appels d'inscriptions et de locataires en quelques secondes, en français ou en anglais",
-    "mar.2b":"Qualifie l'échéancier, le budget et le financement avant que l'appel ne vous parvienne",
-    "mar.2c":"Inscrit visites et rendez-vous directement à votre agenda",
-    "mar.2d":"Servir votre clientèle en français n'est pas optionnel au Québec — c'est son comportement par défaut",
-    "mar.s1w":"Étape 01","mar.s1t":"Transférez votre ligne","mar.s1d":"Gardez votre numéro. Dirigez-le vers Camille en tout temps, ou seulement hors des heures d'ouverture.",
-    "mar.s2w":"Étape 02","mar.s2t":"Décrivez-lui l'entreprise","mar.s2d":"Services, heures, territoire desservi, frais de déplacement, ce qui constitue une urgence.",
-    "mar.s3w":"Étape 03","mar.s3t":"Elle commence à réserver","mar.s3d":"En service en moins de 48 heures, dans l'agenda que vous utilisez déjà.",
-    "mar.p1n":"Départ","mar.p1d":"Jusqu'à 500 appels par mois",
-    "mar.p2n":"Croissance","mar.p2d":"Jusqu'à 1 200 appels par mois",
-    "mar.p3n":"Volume élevé","mar.p3d":"Jusqu'à 2 500 appels par mois",
-    "mar.p4n":"Hors heures seulement","mar.p4d":"Soirs, fins de semaine et jours fériés",
-    "mar.mo":"/mois",
-    "mar.terms":"Tous les prix sont en dollars canadiens, de mois en mois, sans contrat. Dépassement facturé à 0,60 $ la minute.",
-    "mar.pilott":"Essayez-la 14 jours — 269 $","mar.pilots":"Un projet pilote payant sur votre propre ligne, configuré pour votre entreprise. Poursuivez ou arrêtez.",
-    "mar.pilotc":"Réserver un pilote",
 
     "hero.eyebrow":"Salt Technology Group — Canada",
     "hero.h1a":"Nous hébergeons le calcul.",
@@ -952,7 +831,7 @@ const I18N = {
     "ct.lede":"Dites-nous quel étage de la pile vous intéresse et nous vous dirigerons vers la bonne personne.",
     "ct.k1":"Général","ct.k2":"Capacité","ct.k3":"Municipalités","ct.k4":"Région","ct.v4":"Cantons-de-l'Est, Québec",
     "ct.f.name":"Nom","ct.f.org":"Organisation","ct.f.email":"Courriel","ct.f.interest":"Intérêt",
-    "ct.f.o1":"Capacité de nuage d'IA","ct.f.o2":"Accueillir un site","ct.f.o3":"Achat de récoltes","ct.f.o4":"Investissement","ct.f.o5":"Autre","ct.f.o6":"Camille — réceptionniste IA",
+    "ct.f.o1":"Capacité de nuage d'IA","ct.f.o2":"Accueillir un site","ct.f.o3":"Achat de récoltes","ct.f.o4":"Investissement","ct.f.o5":"Autre",
     "ct.f.msg":"Message","ct.f.send":"Envoyer",
     "ct.f.note":"Ce formulaire est un gabarit front-end — reliez-le à votre gestionnaire de courriel ou à votre CRM avant le lancement.",
 
