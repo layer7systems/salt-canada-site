@@ -1,6 +1,6 @@
 # Salt Canada — public website
 
-The public, client-facing site for **Salt Technology Group** — AI cloud, vertical stacks and urban farming — Canadian infrastructure, Canadian jurisdiction.
+The public, client-facing site for **Salt Technology Group Ltd.** (Salt Canada) — a Canadian controlled-environment agriculture operator developing year-round indoor farms in rural Québec.
 
 ## What this is
 
@@ -23,16 +23,10 @@ Any element with a `data-i18n` key must have a matching entry in `I18N.fr`. Miss
 
 ## Editorial rules
 
-This is a **public site for prospective clients**, not an investor deck. Do not publish:
+This is a **public site** for partners, municipalities, grocers and grant reviewers. Keep the story aligned with Salt Canada's rural controlled-environment agriculture mission:
 
-- Street addresses, town names, or any detail that pinpoints a specific property. The two projects are **Site 01** and **Site 02**, both located only as "Eastern Townships, Québec".
-- Property tenure or financing posture ("owned outright", "debt-free", "site acquired").
-- Financials of any kind: project cost, capital raise, revenue, EBITDA, IRR, rate cards, hardware counts, or supplier names.
+- Lead with year-round indoor farming and the revitalization of obsolete, long-vacant industrial buildings in small rural Québec towns (Stanstead, Coaticook and surrounding Eastern Townships / Estrie communities) — not major metropolitan areas.
+- Name the operating company as **Salt Technology Group Ltd.** (Salt Canada), Eastern Townships / Estrie, Québec, Canada, `www.saltcanada.ca`.
+- Do not publish street addresses, financials, electrical-load figures, or internal project issues.
 
-Figures on the page are design targets, not commitments. Detailed site information is offered to prospective clients under NDA.
-
-## Before launch
-
-- [ ] Point the contact form at a mail handler or CRM — it is front-end only today.
-- [ ] Confirm the `@saltcanada.ca` addresses exist.
-- [ ] Set the custom domain (add a `CNAME` file and configure DNS).
+The contact form opens a prefilled `mailto:hello@saltcanada.ca` message. Site and municipal inquiries can also use `sites@saltcanada.ca`.
