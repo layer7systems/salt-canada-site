@@ -25,9 +25,10 @@ Any element with a `data-i18n` key must have a matching entry in `I18N.fr`. Miss
 
 This is a **public site** for partners, municipalities, grocers and grant reviewers. Keep the story aligned with Salt Canada's rural controlled-environment agriculture mission:
 
-- Lead with year-round indoor farming and the revitalization of obsolete, long-vacant industrial buildings in small rural Québec towns (Stanstead, Coaticook and surrounding Eastern Townships / Estrie communities) — not major metropolitan areas.
+- Lead with year-round indoor farming and the revitalization of obsolete, long-vacant industrial buildings in small rural Québec towns — not major metropolitan areas.
+- Publish locations at town / region level only: Site 01 is **Stanstead, Estrie, QC**; Site 02 is **Rural Estrie / MRC de Coaticook, QC** (FR: **Estrie rurale / MRC de Coaticook, QC**), covering Compton, Coaticook and surrounding small rural Estrie towns.
 - Keep the closed-loop biological symbiosis: gourmet mushrooms respire CO₂ that is filtered (MERV-13 + HEPA H13/H14 + enthalpy recovery) and fed to leafy greens and fruiting crops; spent substrate is valorized locally as organic compost.
-- Name the operating company as **Salt Technology Group Ltd.** (Salt Canada), Eastern Townships / Estrie, Québec, Canada, `www.saltcanada.ca`.
-- Do not publish street addresses, financials, electrical-load figures, or internal project issues.
+- Name the operating company as **Salt Technology Group Ltd.** (Salt Canada), `www.saltcanada.ca`.
+- Do not publish street addresses, street numbers, building names, financials, electrical-load figures, or internal project issues.
 
 The contact form opens a prefilled `mailto:hello@saltcanada.ca` message. Site and municipal inquiries can also use `sites@saltcanada.ca`.
